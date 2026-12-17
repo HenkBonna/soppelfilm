@@ -82,16 +82,17 @@ h3 button{
 .video_entry h4{
   margin: 1%;
   text-align: center;
+  display: none;
   /* text-transform: uppercase; */
 }
 
 .video_entry iframe{
   height: 100%;
-  aspect-ratio: 1.33;
+  aspect-ratio: 1.5;
 }
 
 .video_info{
-  display: flex;
+  display: none;
   flex-direction: row;
   margin: 0%;
   justify-content: space-between;
@@ -124,7 +125,7 @@ iframe{
   width: 100%;
   height: auto;
   border: 0px;
-  zoom: 75%;
+  zoom: 50%;
 }
 
 #info {
